@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reclutamiento privado — NEXUS</title>
+  <meta name="description" content="Formulario privado de solicitud para unirse al equipo de NEXUS. Sin contraseñas: tu solicitud se registra para revisión de Admin 0, quien emite un enlace único de activación si es aprobada.">
+  <meta name="theme-color" content="#0f172a">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:title" content="Reclutamiento privado — NEXUS">
+  <meta property="og:description" content="Envía tu solicitud confidencial. Sin contraseñas: revisión de admin0 y enlace único de activación.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect x='1' y='1' width='38' height='38' rx='10' fill='%232563eb'/%3E%3Cpath d='M11.5 27.5v-15l17 15v-15' fill='none' stroke='%23f8fafc' stroke-width='2.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='11.5' cy='12.5' r='2.2' fill='%237dd3fc'/%3E%3Ccircle cx='28.5' cy='27.5' r='2.2' fill='%237dd3fc'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+
+  <!-- Sprite de iconos SVG nativos (sin peticiones externas) -->
+  <svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <symbol id="i-logo" viewBox="0 0 40 40">
+      <rect x="1" y="1" width="38" height="38" rx="10" fill="#2563eb"/>
+      <rect x="1.5" y="1.5" width="37" height="37" rx="9.5" fill="none" stroke="#93c5fd" stroke-opacity=".38"/>
+      <path d="M11.5 27.5v-15l17 15v-15" fill="none" stroke="#f8fafc" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="11.5" cy="12.5" r="2.2" fill="#7dd3fc"/>
+      <circle cx="28.5" cy="27.5" r="2.2" fill="#7dd3fc"/>
+    </symbol>
+    <symbol id="i-shield-check" viewBox="0 0 24 24">
+      <path d="M12 3 5 6v5c0 4.4 2.9 8.4 7 9.7 4.1-1.3 7-5.3 7-9.7V6l-7-3Z"/>
+      <path d="m9.2 12.2 2 2 3.8-4.2"/>
+    </symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24">
+      <rect x="5" y="10.5" width="14" height="9.5" rx="2"/>
+      <path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5M12 14.5v2"/>
+    </symbol>
+    <symbol id="i-user-check" viewBox="0 0 24 24">
+      <circle cx="9" cy="8" r="3.2"/>
+      <path d="M3.3 20c.5-3.3 2.7-5.1 5.7-5.1 1.4 0 2.7.4 3.7 1.2M15 16.2l2 2 4.2-4.6"/>
+    </symbol>
+    <symbol id="i-file-check" viewBox="0 0 24 24">
+      <path d="M6.5 3h7l4 4v14h-11V3Z"/>
+      <path d="M13.5 3v4h4M9 14l2 2 4-4.5"/>
+    </symbol>
+    <symbol id="i-key" viewBox="0 0 24 24">
+      <circle cx="8" cy="15.5" r="3.5"/>
+      <path d="m10.6 13 8.4-8.4M16 7.6l2.4 2.4M13.5 10.1l1.8 1.8"/>
+    </symbol>
+    <symbol id="i-link" viewBox="0 0 24 24">
+      <path d="M10 14a4 4 0 0 0 5.7 0l3-3A4 4 0 1 0 13 5.3l-1.4 1.4"/>
+      <path d="M14 10a4 4 0 0 0-5.7 0l-3 3A4 4 0 1 0 11 18.7l1.4-1.4"/>
+    </symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24">
+      <path d="M4 12h15m-5.5-5.5L19 12l-5.5 5.5"/>
+    </symbol>
+    <symbol id="i-arrow-left" viewBox="0 0 24 24">
+      <path d="M20 12H5m5.5-5.5L5 12l5.5 5.5"/>
+    </symbol>
+    <symbol id="i-send" viewBox="0 0 24 24">
+      <path d="M20.5 3.5 3.5 10.2l6.3 2.3 2.3 6.3 8.4-15.3Z"/>
+      <path d="m9.8 12.5 4.4-4.4"/>
+    </symbol>
+    <symbol id="i-check" viewBox="0 0 24 24">
+      <path d="m4.5 12.5 5 5 10-11"/>
+    </symbol>
+    <symbol id="i-check-circle" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9"/>
+      <path d="m8.2 12.2 2.5 2.5 5.1-5.4"/>
+    </symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24">
+      <path d="M12 4.5 3.5 19.5h17L12 4.5Z"/>
+      <path d="M12 10.2v4.4M12 17.2h.01"/>
+    </symbol>
+    <symbol id="i-info" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9"/>
+      <path d="M12 11v5.2M12 7.8h.01"/>
+    </symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24">
+      <rect x="3" y="5.5" width="18" height="13" rx="2"/>
+      <path d="m3.8 7 8.2 6 8.2-6"/>
+    </symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9"/>
+      <path d="M12 7.5V12l3 1.8"/>
+    </symbol>
+  </svg>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="NEXUS — Ir al inicio">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><use href="#i-logo"/></svg>
+        <span class="brand-name">NEXUS</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Navegación principal">
+        <a class="nav-link" href="index.html#proteccion">Plataforma</a>
+        <a class="nav-link" href="index.html#como-funciona">Cómo funciona</a>
+        <a class="nav-link" href="index.html#descargar">Descarga</a>
+        <a class="nav-link" href="index.html#preguntas">Preguntas</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="header-activate" href="activar.html">
+          <svg class="icon icon--sm" aria-hidden="true"><use href="#i-key"/></svg>
+          Activar licencia
+        </a>
+        <a class="btn btn-outline btn--sm" href="reclutamiento.html" aria-current="page">
+          <svg class="icon icon--sm" aria-hidden="true"><use href="#i-user-check"/></svg>
+          Reclutamiento privado
+        </a>
+      </div>
+
+      <details class="mobile-nav">
+        <summary>
+          <span class="sr-only">Menú de navegación</span>
+          <span class="menu-bars" aria-hidden="true"><span></span></span>
+        </summary>
+        <nav class="mobile-nav-panel" aria-label="Navegación móvil">
+          <a class="mobile-link" href="index.html#proteccion">Plataforma <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+          <a class="mobile-link" href="index.html#como-funciona">Cómo funciona <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+          <a class="mobile-link" href="index.html#descargar">Descarga <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+          <a class="mobile-link" href="index.html#preguntas">Preguntas frecuentes <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+          <div class="mobile-nav-divider" role="presentation"></div>
+          <div class="mobile-nav-actions">
+            <a class="btn btn-secondary btn--sm" href="activar.html">
+              <svg class="icon icon--sm" aria-hidden="true"><use href="#i-key"/></svg>
+              Activar licencia
+            </a>
+            <a class="btn btn-primary btn--sm" href="reclutamiento.html" aria-current="page">
+              <svg class="icon icon--sm" aria-hidden="true"><use href="#i-user-check"/></svg>
+              Reclutamiento privado
+            </a>
+          </div>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <main id="contenido" tabindex="-1">
+    <!-- ============ ENCABEZADO DE PÁGINA ============ -->
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Miga de pan">
+          <a href="index.html">Inicio</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Reclutamiento privado</span>
+        </nav>
+
+        <span class="eyebrow eyebrow-pill">
+          <svg class="icon" aria-hidden="true"><use href="#i-user-check"/></svg>
+          Talento · Acceso restringido
+        </span>
+
+        <h1 class="page-title" id="page-title">Reclutamiento privado</h1>
+        <p class="page-lead">
+          ¿Quieres formar parte del equipo de NEXUS? Completa este formulario confidencial. Aquí no se crean contraseñas ni credenciales: tu solicitud se registra en el servidor NEXUS y queda pendiente de revisión por el administrador (<strong>admin0</strong>), quien te hará llegar un enlace único de activación si tu perfil es aprobado.
+        </p>
+
+        <ul class="page-facts" aria-label="Resumen del proceso">
+          <li><svg class="icon" aria-hidden="true"><use href="#i-lock"/></svg>Sin contraseñas</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-shield-check"/></svg>Revisión por admin0</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-link"/></svg>Enlace único de activación</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ FORMULARIO ============ -->
+    <section class="section recruit-page" aria-label="Solicitud de reclutamiento privado">
+      <div class="container recruit-layout">
+        <div class="form-card" data-reveal>
+          <!-- Estado 1: formulario -->
+          <div id="form-wrap">
+            <div class="form-head">
+              <span class="eyebrow">Solicitud de ingreso</span>
+              <h2 class="form-title" id="form-title">Cuéntanos sobre ti</h2>
+              <p class="form-intro">Los campos marcados con <span class="req" aria-hidden="true">*</span> son obligatorios. Este formulario no solicita ni crea contraseñas.</p>
+            </div>
+
+            <noscript>
+              <div class="form-alert" role="alert">
+                <svg class="icon" aria-hidden="true"><use href="#i-alert"/></svg>
+                <p>Activa JavaScript en tu navegador para completar y validar tu solicitud.</p>
+              </div>
+            </noscript>
+
+            <div class="form-alert" id="form-alert" role="alert" hidden>
+              <svg class="icon" aria-hidden="true"><use href="#i-alert"/></svg>
+              <p id="form-alert-text">Revisa los campos marcados antes de enviar tu solicitud.</p>
+            </div>
+
+            <form id="form-reclutamiento" class="recruit-form" novalidate>
+              <div class="form-grid">
+                <div class="field">
+                  <label class="field-label" for="nombre">Nombre completo o alias <span class="req" aria-hidden="true">*</span></label>
+                  <input class="input" id="nombre" name="nombre" type="text" autocomplete="name" maxlength="80" required placeholder="Ej.: Alex Rivera" aria-describedby="nombre-hint nombre-error">
+                  <p class="field-hint" id="nombre-hint">Puedes usar el nombre o alias con el que te sientas cómodo.</p>
+                  <p class="field-error" id="nombre-error" hidden></p>
+                </div>
+
+                <div class="field">
+                  <label class="field-label" for="correo">Correo de contacto <span class="req" aria-hidden="true">*</span></label>
+                  <input class="input" id="correo" name="correo" type="email" autocomplete="email" inputmode="email" maxlength="120" required placeholder="nombre@dominio.com" spellcheck="false" aria-describedby="correo-hint correo-error">
+                  <p class="field-hint" id="correo-hint">Lo usaremos para contactarte y hacerte llegar el enlace único si tu solicitud es aprobada.</p>
+                  <p class="field-error" id="correo-error" hidden></p>
+                </div>
+
+                <div class="field field--full">
+                  <label class="field-label" for="area">Área o habilidad principal <span class="req" aria-hidden="true">*</span></label>
+                  <select class="input select" id="area" name="area" required aria-describedby="area-hint area-error">
+                    <option value="">Selecciona una opción</option>
+                    <option value="Ciberseguridad ofensiva">Ciberseguridad ofensiva / pentesting</option>
+                    <option value="Seguridad defensiva">Seguridad defensiva / SOC</option>
+                    <option value="Desarrollo de software">Desarrollo de software</option>
+                    <option value="Infraestructura y redes">Infraestructura y redes</option>
+                    <option value="Análisis de datos">Análisis de datos / OSINT</option>
+                    <option value="Diseño y experiencia de usuario">Diseño y experiencia de usuario</option>
+                    <option value="Operaciones y proyectos">Operaciones y gestión de proyectos</option>
+                    <option value="Otra área">Otra área</option>
+                  </select>
+                  <p class="field-hint" id="area-hint">Elige la que mejor describa tu perfil. No necesitas experiencia previa en NEXUS.</p>
+                  <p class="field-error" id="area-error" hidden></p>
+                </div>
+
+                <div class="field field--full">
+                  <label class="field-label" for="experiencia">Experiencia breve <span class="req" aria-hidden="true">*</span></label>
+                  <textarea class="input textarea" id="experiencia" name="experiencia" rows="5" maxlength="600" required placeholder="Cuéntanos tu trayectoria, proyectos o habilidades relevantes (mínimo 20 caracteres)." aria-describedby="experiencia-hint experiencia-error"></textarea>
+                  <div class="field-foot">
+                    <p class="field-hint" id="experiencia-hint">Resume lo esencial: mínimo 20 caracteres y máximo 600.</p>
+                    <span class="char-count" id="experiencia-count" aria-hidden="true">0 / 600</span>
+                  </div>
+                  <p class="field-error" id="experiencia-error" hidden></p>
+                </div>
+
+                <fieldset class="field field--full" aria-describedby="pronombres-hint">
+                  <legend class="field-label">Género / pronombres <span class="field-optional">(opcional)</span></legend>
+                  <p class="field-hint" id="pronombres-hint">Nos ayuda a dirigirnos a ti correctamente. Puedes elegir «Prefiero no especificar».</p>
+                  <div class="choice-grid">
+                    <label class="choice">
+                      <input type="radio" name="pronombres" value="Él">
+                      <span class="choice-face">Él</span>
+                    </label>
+                    <label class="choice">
+                      <input type="radio" name="pronombres" value="Ella">
+                      <span class="choice-face">Ella</span>
+                    </label>
+                    <label class="choice">
+                      <input type="radio" name="pronombres" value="Elle">
+                      <span class="choice-face">Elle</span>
+                    </label>
+                    <label class="choice">
+                      <input type="radio" name="pronombres" value="Prefiero no especificar">
+                      <span class="choice-face">Prefiero no especificar</span>
+                    </label>
+                  </div>
+                </fieldset>
+
+                <div class="field field--full">
+                  <label class="check-field" for="acepto">
+                    <input type="checkbox" id="acepto" name="acepto" required aria-describedby="acepto-error">
+                    <span class="check-box" aria-hidden="true"></span>
+                    <span class="check-text">Confirmo que la información facilitada es veraz y acepto que NEXUS la trate de forma confidencial para evaluar mi solicitud. <span class="req" aria-hidden="true">*</span></span>
+                  </label>
+                  <p class="field-error" id="acepto-error" hidden></p>
+                </div>
+              </div>
+
+              <div class="form-security">
+                <svg class="icon" aria-hidden="true"><use href="#i-lock"/></svg>
+                <p><strong>Sin contraseñas.</strong> Este formulario no crea credenciales ni solicita claves. Si tu solicitud es aprobada, admin0 te hará llegar un enlace único de activación.</p>
+              </div>
+
+              <div class="form-actions">
+                <button class="btn btn-primary" id="submit-reclutamiento" type="submit">
+                  <svg class="icon" aria-hidden="true"><use href="#i-send"/></svg>
+                  <span data-submit-label>Enviar solicitud</span>
+                </button>
+                <a class="text-link" href="index.html">
+                  <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow-left"/></svg>
+                  Volver al inicio
+                </a>
+              </div>
+            </form>
+          </div>
+
+          <!-- Estado 2: solicitud recibida (en revisión de admin0) -->
+          <div class="success-panel" id="solicitud-enviada" role="region" aria-labelledby="success-title" tabindex="-1" hidden>
+            <div class="state-head">
+              <span class="success-icon" aria-hidden="true"><svg class="icon"><use href="#i-check-circle"/></svg></span>
+              <span class="eyebrow">Solicitud recibida</span>
+            </div>
+            <h2 class="success-title" id="success-title">Tu solicitud quedó en revisión</h2>
+            <p class="success-lead">
+              Gracias por tu interés en NEXUS. Tu solicitud se registró correctamente y quedó <strong>pendiente de revisión por el administrador (admin0)</strong>. Si tu perfil es aprobado, te hará llegar un enlace único de activación para <strong id="solicitud-correo"></strong> por un canal privado.
+            </p>
+
+            <dl class="receipt">
+              <div>
+                <dt>Referencia</dt>
+                <dd><code id="solicitud-ref">—</code></dd>
+              </div>
+              <div>
+                <dt>Fecha de registro (UTC)</dt>
+                <dd id="solicitud-fecha">—</dd>
+              </div>
+              <div>
+                <dt>Estado</dt>
+                <dd><span class="state-pill"><span class="state-dot"></span>Pendiente de revisión</span></dd>
+              </div>
+              <div>
+                <dt>Contraseña</dt>
+                <dd>No creada</dd>
+              </div>
+            </dl>
+
+            <ul class="next-steps">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg><span><strong>Revisión de admin0.</strong> El administrador consulta tu solicitud en el panel de control y decide si aprueba o rechaza tu candidatura.</span></li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg><span><strong>Enlace único.</strong> Si eres aprobado, admin0 genera un enlace personal de un solo uso y te lo hace llegar por un canal privado.</span></li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-shield-check"/></svg><span><strong>Evalúa y activa.</strong> Ese enlace abre la página de activación, donde superarás una breve evaluación técnica y, desde un PC, podrás descargar el panel de empleado.</span></li>
+            </ul>
+
+            <div class="success-actions">
+              <a class="btn btn-primary" href="index.html">
+                <svg class="icon" aria-hidden="true"><use href="#i-arrow-left"/></svg>
+                Volver al inicio
+              </a>
+              <a class="btn btn-secondary" href="activar.html">
+                <svg class="icon" aria-hidden="true"><use href="#i-key"/></svg>
+                Ya tengo un enlace de activación
+              </a>
+            </div>
+
+            <p class="success-reset">
+              <button class="link-button" type="button" id="nueva-solicitud">Enviar otra solicitud</button>
+            </p>
+
+            <p class="static-note">
+              <svg class="icon icon--sm" aria-hidden="true"><use href="#i-info"/></svg>
+              <span>Tu solicitud quedó guardada en la base de datos operativa de NEXUS. No se ha creado ninguna contraseña ni se ha enviado ningún dato a terceros. La revisión y el enlace de activación los gestiona Admin 0.</span>
+            </p>
+          </div>
+        </div>
+
+        <!-- ============ COLUMNA LATERAL ============ -->
+        <aside class="recruit-aside" aria-label="Información del proceso de reclutamiento">
+          <div class="aside-card" data-reveal>
+            <h2 class="aside-title"><svg class="icon" aria-hidden="true"><use href="#i-file-check"/></svg>Qué ocurre después</h2>
+            <ol class="process">
+              <li>
+                <span class="process-num" aria-hidden="true">01</span>
+                <div>
+                  <strong>Postulación privada</strong>
+                  <p>Envías este formulario. La solicitud se registra en el servidor NEXUS; no se crean contraseñas ni credenciales.</p>
+                </div>
+              </li>
+              <li>
+                <span class="process-num" aria-hidden="true">02</span>
+                <div>
+                  <strong>Revisión de admin0</strong>
+                  <p>El administrador (admin0) evalúa tu perfil de forma confidencial y según las necesidades del equipo.</p>
+                </div>
+              </li>
+              <li>
+                <span class="process-num" aria-hidden="true">03</span>
+                <div>
+                  <strong>Enlace único de activación</strong>
+                  <p>Si tu solicitud es aprobada, admin0 genera un enlace personal y de un solo uso que te hace llegar por un canal privado.</p>
+                </div>
+              </li>
+              <li>
+                <span class="process-num" aria-hidden="true">04</span>
+                <div>
+                  <strong>Evalúas y activas</strong>
+                  <p>Abres el enlace, superas la evaluación técnica automática y, desde un PC, descargas el panel de empleado.</p>
+                </div>
+              </li>
+            </ol>
+          </div>
+
+          <div class="aside-card" data-reveal>
+            <h2 class="aside-title"><svg class="icon" aria-hidden="true"><use href="#i-lock"/></svg>Confidencialidad</h2>
+            <ul class="mini-list">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>Este formulario nunca te pedirá contraseñas, claves ni datos bancarios.</span></li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>Tu información se usa únicamente para evaluar tu solicitud.</span></li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>El campo de género o pronombres es opcional y puedes omitirlo.</span></li>
+            </ul>
+          </div>
+
+          <div class="aside-card aside-card--accent" data-reveal>
+            <h2 class="aside-title"><svg class="icon" aria-hidden="true"><use href="#i-link"/></svg>¿Ya tienes un enlace?</h2>
+            <p class="aside-text">Si admin0 aprobó tu solicitud y recibiste tu enlace único, puedes comprobarlo en la página de activación.</p>
+            <a class="btn btn-secondary" href="activar.html">
+              Ir a activar mi acceso
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg>
+            </a>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="NEXUS — Ir al inicio">
+            <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><use href="#i-logo"/></svg>
+            <span class="brand-name">NEXUS</span>
+          </a>
+          <p>Protección primero. Ciberseguridad diseñada para organizaciones que no pueden permitirse detenerse.</p>
+          <p class="footer-badge"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-shield-check"/></svg>Portal NEXUS · Sin rastreadores</p>
+        </div>
+
+        <nav class="footer-col" aria-label="Plataforma">
+          <h2 class="footer-title">Plataforma</h2>
+          <ul>
+            <li><a href="index.html#proteccion">Enfoque protection-first</a></li>
+            <li><a href="index.html#como-funciona">Cómo funciona</a></li>
+            <li><a href="index.html#descargar">Descargar NEXUS</a></li>
+            <li><a href="index.html#preguntas">Preguntas frecuentes</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer-col" aria-label="Accesos directos">
+          <h2 class="footer-title">Accesos</h2>
+          <ul>
+            <li><a href="activar.html">Activar licencia</a></li>
+            <li><a href="reclutamiento.html">Reclutamiento privado</a></li>
+            <li><a href="index.html#descargar">Descargar la app</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span data-year>2026</span> NEXUS. Todos los derechos reservados.</p>
+        <p>HTML5, CSS3 y JavaScript nativo. Sin cookies de seguimiento.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

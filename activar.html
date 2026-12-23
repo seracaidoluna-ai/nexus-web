@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Activación de acceso — NEXUS</title>
+  <meta name="description" content="Página de activación para postulantes aprobados de NEXUS. Comprueba tu enlace único con token de forma segura, sin contraseñas.">
+  <meta name="theme-color" content="#0f172a">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:title" content="Activación de acceso — NEXUS">
+  <meta property="og:description" content="Comprueba tu enlace único de activación. Sin contraseñas: tu token se lee en tu navegador y se muestra enmascarado.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect x='1' y='1' width='38' height='38' rx='10' fill='%232563eb'/%3E%3Cpath d='M11.5 27.5v-15l17 15v-15' fill='none' stroke='%23f8fafc' stroke-width='2.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='11.5' cy='12.5' r='2.2' fill='%237dd3fc'/%3E%3Ccircle cx='28.5' cy='27.5' r='2.2' fill='%237dd3fc'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+
+  <!-- Sprite de iconos SVG nativos (sin peticiones externas) -->
+  <svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <symbol id="i-logo" viewBox="0 0 40 40">
+      <rect x="1" y="1" width="38" height="38" rx="10" fill="#2563eb"/>
+      <rect x="1.5" y="1.5" width="37" height="37" rx="9.5" fill="none" stroke="#93c5fd" stroke-opacity=".38"/>
+      <path d="M11.5 27.5v-15l17 15v-15" fill="none" stroke="#f8fafc" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="11.5" cy="12.5" r="2.2" fill="#7dd3fc"/>
+      <circle cx="28.5" cy="27.5" r="2.2" fill="#7dd3fc"/>
+    </symbol>
+    <symbol id="i-shield-check" viewBox="0 0 24 24">
+      <path d="M12 3 5 6v5c0 4.4 2.9 8.4 7 9.7 4.1-1.3 7-5.3 7-9.7V6l-7-3Z"/>
+      <path d="m9.2 12.2 2 2 3.8-4.2"/>
+    </symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24">
+      <rect x="5" y="10.5" width="14" height="9.5" rx="2"/>
+      <path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5M12 14.5v2"/>
+    </symbol>
+    <symbol id="i-user-check" viewBox="0 0 24 24">
+      <circle cx="9" cy="8" r="3.2"/>
+      <path d="M3.3 20c.5-3.3 2.7-5.1 5.7-5.1 1.4 0 2.7.4 3.7 1.2M15 16.2l2 2 4.2-4.6"/>
+    </symbol>
+    <symbol id="i-key" viewBox="0 0 24 24">
+      <circle cx="8" cy="15.5" r="3.5"/>
+      <path d="m10.6 13 8.4-8.4M16 7.6l2.4 2.4M13.5 10.1l1.8 1.8"/>
+    </symbol>
+    <symbol id="i-link" viewBox="0 0 24 24">
+      <path d="M10 14a4 4 0 0 0 5.7 0l3-3A4 4 0 1 0 13 5.3l-1.4 1.4"/>
+      <path d="M14 10a4 4 0 0 0-5.7 0l-3 3A4 4 0 1 0 11 18.7l1.4-1.4"/>
+    </symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24">
+      <path d="M4 12h15m-5.5-5.5L19 12l-5.5 5.5"/>
+    </symbol>
+    <symbol id="i-arrow-left" viewBox="0 0 24 24">
+      <path d="M20 12H5m5.5-5.5L5 12l5.5 5.5"/>
+    </symbol>
+    <symbol id="i-download" viewBox="0 0 24 24">
+      <path d="M12 3.5v11m0 0 4.2-4.2M12 14.5 7.8 10.3M4.5 20h15"/>
+    </symbol>
+    <symbol id="i-laptop" viewBox="0 0 24 24">
+      <rect x="4" y="5" width="16" height="11" rx="2"/>
+      <path d="M2.5 19h19"/>
+    </symbol>
+    <symbol id="i-mobile" viewBox="0 0 24 24">
+      <rect x="7" y="2.5" width="10" height="19" rx="2.4"/>
+      <path d="M10.5 18.5h3"/>
+    </symbol>
+    <symbol id="i-check" viewBox="0 0 24 24">
+      <path d="m4.5 12.5 5 5 10-11"/>
+    </symbol>
+    <symbol id="i-check-circle" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9"/>
+      <path d="m8.2 12.2 2.5 2.5 5.1-5.4"/>
+    </symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24">
+      <path d="M12 4.5 3.5 19.5h17L12 4.5Z"/>
+      <path d="M12 10.2v4.4M12 17.2h.01"/>
+    </symbol>
+    <symbol id="i-info" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9"/>
+      <path d="M12 11v5.2M12 7.8h.01"/>
+    </symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9"/>
+      <path d="M12 7.5V12l3 1.8"/>
+    </symbol>
+  </svg>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="NEXUS — Ir al inicio">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><use href="#i-logo"/></svg>
+        <span class="brand-name">NEXUS</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Navegación principal">
+        <a class="nav-link" href="index.html#proteccion">Plataforma</a>
+        <a class="nav-link" href="index.html#como-funciona">Cómo funciona</a>
+        <a class="nav-link" href="index.html#descargar">Descarga</a>
+        <a class="nav-link" href="index.html#preguntas">Preguntas</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="header-activate" href="activar.html" aria-current="page">
+          <svg class="icon icon--sm" aria-hidden="true"><use href="#i-key"/></svg>
+          Activar licencia
+        </a>
+        <a class="btn btn-outline btn--sm" href="reclutamiento.html">
+          <svg class="icon icon--sm" aria-hidden="true"><use href="#i-user-check"/></svg>
+          Reclutamiento privado
+        </a>
+      </div>
+
+      <details class="mobile-nav">
+        <summary>
+          <span class="sr-only">Menú de navegación</span>
+          <span class="menu-bars" aria-hidden="true"><span></span></span>
+        </summary>
+        <nav class="mobile-nav-panel" aria-label="Navegación móvil">
+          <a class="mobile-link" href="index.html#proteccion">Plataforma <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+          <a class="mobile-link" href="index.html#como-funciona">Cómo funciona <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+          <a class="mobile-link" href="index.html#descargar">Descarga <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+          <a class="mobile-link" href="index.html#preguntas">Preguntas frecuentes <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+          <div class="mobile-nav-divider" role="presentation"></div>
+          <div class="mobile-nav-actions">
+            <a class="btn btn-secondary btn--sm" href="activar.html" aria-current="page">
+              <svg class="icon icon--sm" aria-hidden="true"><use href="#i-key"/></svg>
+              Activar licencia
+            </a>
+            <a class="btn btn-primary btn--sm" href="reclutamiento.html">
+              <svg class="icon icon--sm" aria-hidden="true"><use href="#i-user-check"/></svg>
+              Reclutamiento privado
+            </a>
+          </div>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <main id="contenido" tabindex="-1">
+    <!-- ============ ENCABEZADO DE PÁGINA ============ -->
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Miga de pan">
+          <a href="index.html">Inicio</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Activación de acceso</span>
+        </nav>
+
+        <span class="eyebrow eyebrow-pill">
+          <svg class="icon" aria-hidden="true"><use href="#i-key"/></svg>
+          Acceso · Enlace único
+        </span>
+
+        <h1 class="page-title" id="page-title">Activación de acceso</h1>
+        <p class="page-lead">
+          Espacio para postulantes aprobados por el administrador (<strong>admin0</strong>). Comprobamos tu enlace único contra el servidor NEXUS, aplicamos una evaluación técnica automática según tu área y habilitamos la descarga del panel de empleado, exclusivo de <strong>PC / Escritorio</strong>. Aquí nunca tendrás que crear ni exponer contraseñas.
+        </p>
+
+        <ul class="page-facts" aria-label="Características del enlace">
+          <li><svg class="icon" aria-hidden="true"><use href="#i-link"/></svg>Enlace personal</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-shield-check"/></svg>Evaluación automática</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-laptop"/></svg>Panel de empleado solo PC</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ ESTADO DEL ENLACE ============ -->
+    <section class="section activate-page" aria-label="Estado de tu enlace de activación">
+      <div class="container activate-layout">
+        <div class="activate-card" id="activacion" data-activation data-status="loading" data-reveal>
+          <noscript>
+            <div class="form-alert" role="alert">
+              <svg class="icon" aria-hidden="true"><use href="#i-alert"/></svg>
+              <p>Activa JavaScript en tu navegador para comprobar tu enlace único de activación.</p>
+            </div>
+          </noscript>
+
+          <!-- Estado 1: comprobando el enlace contra el servidor -->
+          <div class="activate-state" data-state="loading" aria-labelledby="loading-title" tabindex="-1">
+            <div class="state-head">
+              <span class="state-icon state-icon--ok" aria-hidden="true"><svg class="icon"><use href="#i-clock"/></svg></span>
+              <span class="eyebrow">Comprobando enlace</span>
+            </div>
+            <h2 class="state-title" id="loading-title">Verificando tu enlace de activación…</h2>
+            <p class="state-lead">
+              Estamos consultando al servidor NEXUS para confirmar que el enlace es válido y está vigente. No cierres esta página.
+            </p>
+            <div class="loading-bar" aria-hidden="true"><span></span></div>
+          </div>
+
+          <!-- Estado 2: enlace ausente, inválido, usado, caducado o bloqueado -->
+          <div class="activate-state" data-state="invalid" aria-labelledby="invalid-title" tabindex="-1" hidden>
+            <div class="state-head">
+              <span class="state-icon state-icon--warn" aria-hidden="true"><svg class="icon"><use href="#i-alert"/></svg></span>
+              <span class="eyebrow eyebrow--warn" id="invalid-eyebrow">Enlace no disponible</span>
+            </div>
+            <h2 class="state-title" id="invalid-title">Enlace inválido o expirado</h2>
+            <p class="state-lead" id="invalid-reason">
+              No encontramos ningún token de activación en la dirección. Abre el enlace completo que recibiste de Admin 0 o solicita uno nuevo.
+            </p>
+
+            <ul class="state-reasons">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>El enlace debe incluir el parámetro <code>?token=…</code> completo, sin cortarlo ni modificar la dirección.</span></li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>El servidor NEXUS valida el token: los enlaces son personales, caducan y la descarga del panel de empleado los consume.</span></li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>Si tu enlace caducó, tu evaluación no fue superada o ya se usó, Admin 0 puede revisar tu solicitud y emitir uno nuevo.</span></li>
+            </ul>
+
+            <div class="state-actions">
+              <a class="btn btn-primary" href="reclutamiento.html">
+                <svg class="icon" aria-hidden="true"><use href="#i-user-check"/></svg>
+                Ir al reclutamiento privado
+              </a>
+              <a class="btn btn-secondary" href="index.html">
+                <svg class="icon" aria-hidden="true"><use href="#i-arrow-left"/></svg>
+                Volver al inicio
+              </a>
+              <button class="btn btn-secondary" type="button" id="retry-activation" hidden>
+                <svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>
+                Reintentar comprobación
+              </button>
+            </div>
+          </div>
+
+          <!-- Estado 3: evaluación técnica automática según el área de la postulación -->
+          <div class="activate-state" data-state="quiz" aria-labelledby="quiz-title" tabindex="-1" hidden>
+            <div class="mobile-only-notice" id="mobile-quiz-notice" hidden>
+              <span class="mobile-notice-icon" aria-hidden="true"><svg class="icon"><use href="#i-laptop"/></svg></span>
+              <div>
+                <strong>Panel de empleado exclusivo de PC / Escritorio</strong>
+                <p>Estás en un dispositivo móvil. Puedes realizar la evaluación técnica desde aquí, pero <strong>no podrás descargar el panel de empleado en este dispositivo</strong>. Cuando la apruebes, abre este mismo enlace desde un ordenador para descargarlo.</p>
+              </div>
+            </div>
+
+            <div class="state-head">
+              <span class="state-icon state-icon--ok" aria-hidden="true"><svg class="icon"><use href="#i-shield-check"/></svg></span>
+              <span class="eyebrow">Evaluación técnica automática</span>
+            </div>
+            <h2 class="state-title" id="quiz-title">Evaluación de <span id="quiz-area">…</span></h2>
+            <p class="state-lead">
+              Tu enlace está verificado. Antes de habilitar la descarga del panel de empleado (solo PC / Escritorio) debes superar esta evaluación de <strong id="quiz-total">5</strong> preguntas. Necesitas un <strong id="quiz-min">70%</strong> para aprobar.
+            </p>
+
+            <dl class="receipt">
+              <div>
+                <dt>Postulante</dt>
+                <dd id="quiz-name">…</dd>
+              </div>
+              <div>
+                <dt>Referencia</dt>
+                <dd><code id="quiz-ref">…</code></dd>
+              </div>
+              <div>
+                <dt>Área evaluada</dt>
+                <dd id="quiz-area-receipt">…</dd>
+              </div>
+              <div>
+                <dt>Token de activación</dt>
+                <dd><code id="token-mask-quiz" aria-label="Token enmascarado">••••••••</code></dd>
+              </div>
+            </dl>
+
+            <div class="form-alert" id="quiz-alert" role="alert" hidden>
+              <svg class="icon" aria-hidden="true"><use href="#i-alert"/></svg>
+              <p id="quiz-alert-text">Responde las 5 preguntas antes de enviar la evaluación.</p>
+            </div>
+
+            <form id="quiz-form" class="quiz-form" novalidate>
+              <div id="quiz-questions" class="quiz-questions"></div>
+              <div class="form-actions">
+                <button class="btn btn-primary" id="quiz-submit" type="submit">
+                  <svg class="icon" aria-hidden="true"><use href="#i-check-circle"/></svg>
+                  <span id="quiz-submit-label">Enviar evaluación</span>
+                </button>
+                <a class="text-link" href="index.html">
+                  <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow-left"/></svg>
+                  Cancelar y volver al inicio
+                </a>
+              </div>
+            </form>
+
+            <p class="static-note">
+              <svg class="icon icon--sm" aria-hidden="true"><use href="#i-lock"/></svg>
+              <span>La corrección se realiza en el servidor NEXUS y cada intento queda registrado con el dispositivo detectado. Si no alcanzas el mínimo, el acceso queda bloqueado y no se muestra ningún enlace de descarga.</span>
+            </p>
+          </div>
+
+          <!-- Estado 4: evaluación aprobada · descarga real solo para PC/Escritorio -->
+          <div class="activate-state" data-state="passed" aria-labelledby="passed-title" tabindex="-1" hidden>
+            <div class="mobile-only-notice" id="mobile-passed-notice" hidden>
+              <span class="mobile-notice-icon" aria-hidden="true"><svg class="icon"><use href="#i-laptop"/></svg></span>
+              <div>
+                <strong>Evaluación aprobada · descarga solo disponible en PC / Escritorio</strong>
+                <p>El panel de empleado es exclusivo de PC / Escritorio. Por seguridad, en dispositivos móviles <strong>no se muestra ningún botón de descarga</strong>. Abre este mismo enlace desde un ordenador para descargar el paquete.</p>
+              </div>
+            </div>
+
+            <div class="state-head">
+              <span class="state-icon state-icon--ok" aria-hidden="true"><svg class="icon"><use href="#i-check-circle"/></svg></span>
+              <span class="eyebrow" id="passed-eyebrow">Evaluación aprobada</span>
+            </div>
+            <h2 class="state-title" id="passed-title">Acceso habilitado para descarga</h2>
+            <p class="state-lead" id="passed-lead">
+              Superaste la evaluación técnica. Ya puedes descargar el paquete real del panel de empleado para PC / Escritorio. El enlace es personal y de un solo uso.
+            </p>
+
+            <dl class="receipt">
+              <div>
+                <dt>Postulante</dt>
+                <dd id="passed-name">…</dd>
+              </div>
+              <div>
+                <dt>Referencia</dt>
+                <dd><code id="passed-ref">…</code></dd>
+              </div>
+              <div>
+                <dt>Puntaje obtenido</dt>
+                <dd id="passed-score">…</dd>
+              </div>
+              <div>
+                <dt>Estado</dt>
+                <dd><span class="state-pill"><span class="state-dot"></span><span id="passed-status-label">Habilitado</span></span></dd>
+              </div>
+            </dl>
+
+            <div id="passed-desktop-actions" hidden>
+              <div class="download-callout">
+                <span class="os-icon" aria-hidden="true"><svg class="icon"><use href="#i-laptop"/></svg></span>
+                <div>
+                  <strong>Panel de empleado · Windows / Linux / macOS (.zip)</strong>
+                  <span>Paquete real de escritorio con las fuentes del cliente NEXUS. La descarga consume este enlace.</span>
+                </div>
+              </div>
+              <div class="state-actions">
+                <a class="btn btn-primary" id="employee-download" rel="noopener">
+                  <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>
+                  <span id="employee-download-label">Descargar panel de empleado (.zip)</span>
+                </a>
+                <a class="btn btn-secondary" href="index.html">
+                  <svg class="icon" aria-hidden="true"><use href="#i-arrow-left"/></svg>
+                  Volver al inicio
+                </a>
+              </div>
+              <p class="download-footnote" id="employee-download-note">
+                <svg class="icon icon--sm" aria-hidden="true"><use href="#i-info"/></svg>
+                <span>Enlace de un solo uso: se invalida en cuanto se completa la descarga. No lo compartas ni lo reenvíes.</span>
+              </p>
+            </div>
+
+            <div id="passed-mobile-actions" hidden>
+              <ul class="next-steps">
+                <li><svg class="icon" aria-hidden="true"><use href="#i-laptop"/></svg><span><strong>Abre este mismo enlace en un ordenador.</strong> La evaluación ya está aprobada y el enlace sigue disponible para PC / Escritorio.</span></li>
+                <li><svg class="icon" aria-hidden="true"><use href="#i-lock"/></svg><span><strong>Sin descarga en móvil.</strong> El servidor NEXUS rechaza las descargas del panel de empleado desde navegadores móviles.</span></li>
+                <li><svg class="icon" aria-hidden="true"><use href="#i-check-circle"/></svg><span><strong>También puedes descargar NEXUS Usuario para móvil.</strong> Es la aplicación de usuario, no el panel de empleado.</span></li>
+              </ul>
+              <div class="state-actions">
+                <a class="btn btn-secondary" href="index.html#descargar">
+                  <svg class="icon" aria-hidden="true"><use href="#i-mobile"/></svg>
+                  Descargar NEXUS Usuario
+                </a>
+                <a class="btn btn-secondary" href="index.html">
+                  <svg class="icon" aria-hidden="true"><use href="#i-arrow-left"/></svg>
+                  Volver al inicio
+                </a>
+              </div>
+            </div>
+
+            <p class="static-note">
+              <svg class="icon icon--sm" aria-hidden="true"><use href="#i-shield-check"/></svg>
+              <span>El panel de empleado es exclusivo de PC / Escritorio (Windows, Linux o macOS). El servidor bloquea la descarga en dispositivos móviles y no consume el enlace cuando lo intentas desde uno.</span>
+            </p>
+          </div>
+
+          <!-- Estado 5: evaluación no superada · acceso bloqueado -->
+          <div class="activate-state" data-state="failed" aria-labelledby="failed-title" tabindex="-1" hidden>
+            <div class="state-head">
+              <span class="state-icon state-icon--warn" aria-hidden="true"><svg class="icon"><use href="#i-alert"/></svg></span>
+              <span class="eyebrow eyebrow--warn">Evaluación no superada</span>
+            </div>
+            <h2 class="state-title" id="failed-title">Acceso bloqueado</h2>
+            <p class="state-lead" id="failed-lead">
+              La evaluación no alcanzó el puntaje mínimo. El acceso quedó bloqueado y no hay ningún enlace de descarga disponible.
+            </p>
+
+            <dl class="receipt">
+              <div>
+                <dt>Postulante</dt>
+                <dd id="failed-name">…</dd>
+              </div>
+              <div>
+                <dt>Referencia</dt>
+                <dd><code id="failed-ref">…</code></dd>
+              </div>
+              <div>
+                <dt>Puntaje obtenido</dt>
+                <dd id="failed-score">…</dd>
+              </div>
+              <div>
+                <dt>Mínimo requerido</dt>
+                <dd id="failed-min">70%</dd>
+              </div>
+            </dl>
+
+            <ul class="state-reasons">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>El intento quedó registrado en <code>evaluaciones_intentos</code> junto con el dispositivo detectado por el servidor.</span></li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>Tu postulación queda en estado <code>evaluacion_fallida</code> y el enlace de activación deja de servir.</span></li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>Admin 0 puede revisar tu caso y emitir un nuevo enlace de activación si lo considera oportuno.</span></li>
+            </ul>
+
+            <div class="state-actions">
+              <a class="btn btn-primary" href="reclutamiento.html">
+                <svg class="icon" aria-hidden="true"><use href="#i-user-check"/></svg>
+                Volver al reclutamiento
+              </a>
+              <a class="btn btn-secondary" href="index.html">
+                <svg class="icon" aria-hidden="true"><use href="#i-arrow-left"/></svg>
+                Volver al inicio
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- ============ COLUMNA LATERAL ============ -->
+        <aside class="activate-aside" aria-label="Ayuda sobre la activación">
+          <div class="aside-card" data-reveal>
+            <h2 class="aside-title"><svg class="icon" aria-hidden="true"><use href="#i-link"/></svg>Tu enlace único</h2>
+            <ul class="mini-list">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span><strong>Personal.</strong> Solo funciona para la solicitud aprobada a la que fue emitido.</span></li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span><strong>Evaluación obligatoria.</strong> Debes superar la evaluación técnica automática para habilitar la descarga.</span></li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span><strong>Un solo uso.</strong> La descarga del panel de empleado consume el enlace; no lo compartas ni lo reenvíes.</span></li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span><strong>Panel de empleado solo PC.</strong> Los navegadores móviles no pueden descargarlo; si estás en móvil, abre el mismo enlace en un ordenador.</span></li>
+            </ul>
+          </div>
+
+          <div class="aside-card aside-card--accent" data-reveal>
+            <h2 class="aside-title"><svg class="icon" aria-hidden="true"><use href="#i-user-check"/></svg>¿Problemas con tu enlace?</h2>
+            <p class="aside-text">Si el enlace no funciona o crees que ha caducado, revisa tu solicitud y solicita a admin0 que emita uno nuevo.</p>
+            <a class="btn btn-secondary" href="reclutamiento.html">
+              Volver al reclutamiento
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg>
+            </a>
+          </div>
+
+          <div class="aside-card" data-reveal>
+            <h2 class="aside-title"><svg class="icon" aria-hidden="true"><use href="#i-shield-check"/></svg>Protección primero</h2>
+            <p class="aside-text">El token se envía al servidor NEXUS para comprobarse y corregir la evaluación; no se guarda en cookies ni en almacenamiento local. Esta página no utiliza rastreadores. Si compartes un equipo, cierra el navegador al terminar.</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="NEXUS — Ir al inicio">
+            <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><use href="#i-logo"/></svg>
+            <span class="brand-name">NEXUS</span>
+          </a>
+          <p>Protección primero. Ciberseguridad diseñada para organizaciones que no pueden permitirse detenerse.</p>
+          <p class="footer-badge"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-shield-check"/></svg>Portal NEXUS · Sin rastreadores</p>
+        </div>
+
+        <nav class="footer-col" aria-label="Plataforma">
+          <h2 class="footer-title">Plataforma</h2>
+          <ul>
+            <li><a href="index.html#proteccion">Enfoque protection-first</a></li>
+            <li><a href="index.html#como-funciona">Cómo funciona</a></li>
+            <li><a href="index.html#descargar">Descargar NEXUS</a></li>
+            <li><a href="index.html#preguntas">Preguntas frecuentes</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer-col" aria-label="Accesos directos">
+          <h2 class="footer-title">Accesos</h2>
+          <ul>
+            <li><a href="activar.html">Activar licencia</a></li>
+            <li><a href="reclutamiento.html">Reclutamiento privado</a></li>
+            <li><a href="index.html#descargar">Descargar la app</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span data-year>2026</span> NEXUS. Todos los derechos reservados.</p>
+        <p>HTML5, CSS3 y JavaScript nativo. Sin cookies de seguimiento.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
